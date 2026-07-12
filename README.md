@@ -21,7 +21,7 @@
 |-------|-----------|
 | Framework | Spring Boot 3.2 |
 | Security | Spring Security + JWT (jjwt) |
-| Database | MySQL 8 + Spring Data JPA |
+| Database | PostgreSQL + Spring Data JPA |
 | ORM | Hibernate |
 | Scheduler | Spring @Scheduled |
 | Validation | Jakarta Validation |
@@ -288,12 +288,3 @@ POST /api/accounts/transfer
 > "It's a global exception handler. Instead of writing try-catch in every controller method, I throw custom exceptions from the service layer and @RestControllerAdvice catches them centrally and converts them to proper HTTP responses with correct status codes."
 
 ---
-
-## Resume Bullet Points (Copy These!)
-
-- *Built a Core Banking REST API with Spring Boot 3 implementing ACID-compliant fund transfers using `@Transactional`*
-- *Implemented JWT-based authentication with role-based access control (CUSTOMER/TELLER/ADMIN) using Spring Security*
-- *Designed paginated transaction history with Spring Data JPA custom JPQL queries*
-- *Implemented scheduled daily interest calculation using Spring `@Scheduled` cron jobs*
-- *Wrote unit tests with JUnit 5 and Mockito covering 5+ critical banking scenarios*
-- *Documented all REST endpoints with Swagger/OpenAPI 3*
